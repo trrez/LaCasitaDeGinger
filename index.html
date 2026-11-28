@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="La Casita de Ginger: pastelería temática en Chillán donde la Navidad se vive todo el año." />
+    <title>La Casita de Ginger | Pastelería temática en Chillán</title>
+
+    <!-- CSS de la plantilla Assan (Bootstrap 4 + plugins) -->
+    <link rel="stylesheet" href="assets/plantilla/css/plugins/plugins.css" />
+    <link rel="stylesheet" href="assets/plantilla/css/style-restaurant.css" />
+
+    <!-- Tipografía de la marca (Evaluación N°2) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Mountains+of+Christmas:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos propios de La Casita de Ginger (se cargan al final para adaptar la plantilla) -->
+    <link rel="stylesheet" href="assets/css/casita.css" />
+  </head>
+  <body>
+    <!-- Precargador de la plantilla -->
+    <div id="preloader"><div id="preloader-inner"></div></div>
+
+    <header class="header-main header-transparent">
+      <!-- Barra superior: estado del local (JavaScript) y redes -->
+      <div class="top-bar">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-center flex-wrap">
+            <p class="estado-local mb0" id="estadoLocal" aria-live="polite">
+              <span class="estado-punto"></span>
+              <span class="estado-texto">Lunes a sábado de 9:30 a 20:30 hrs</span>
+            </p>
+            <div class="top-socials">
+              <a href="https://www.instagram.com/lacasitadeginger_" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-instagram" aria-label="Instagram">
+                <i class="fa fa-instagram"></i><i class="fa fa-instagram"></i>
+              </a>
+              <a href="https://www.facebook.com/p/La-Casita-de-Ginger-61571654724195/" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-facebook" aria-label="Facebook">
+                <i class="fa fa-facebook"></i><i class="fa fa-facebook"></i>
+              </a>
+              <a href="https://www.tiktok.com/@lacasitadeginger" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-tiktok" aria-label="TikTok">
+                <i class="fa fa-music"></i><i class="fa fa-music"></i>
+              </a>
+              <a href="https://wa.me/56966292613?text=Hola,%20quiero%20hacer%20un%20pedido%20en%20La%20Casita%20de%20Ginger" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-whatsapp" aria-label="WhatsApp">
+                <i class="fa fa-whatsapp"></i><i class="fa fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg navbar-light bg-faded">
+        <div class="container">
+          <a class="navbar-brand marca" href="index.html">
+            <img src="assets/img/logo.webp" alt="Logo de La Casita de Ginger" width="56" height="56" />
+            <span class="marca-textos">
+              <span class="marca-nombre">La Casita de Ginger</span>
+              <span class="marca-lema">Donde la Navidad se vive todo el año</span>
+            </span>
+          </a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div id="menuPrincipal" class="navbar-collapse collapse">
+            <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+              <li class="nav-item"><a class="nav-link btn btn-primary" href="contacto.html#pedido">Hacer un pedido</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <!-- PORTADA (reemplaza el slider Revolution de la plantilla) -->
+      <section class="portada bg-parallax parallax-overlay" id="inicio" style="background-image: url('assets/img/nuestra-galletita-ginger.webp')">
+        <div class="container text-center">
+          <p class="portada-sobre">Pastelería y cafetería temática en Chillán</p>
+          <h1 class="portada-titulo">Magia, Dulzura &amp; Navidad</h1>
+          <p class="lead text-white">Un rincón único en Chillán donde la calidez de hogar se vive los 365 días del año.</p>
+          <a href="#bienvenida" class="btn btn-primary btn-lg">Descubrir La Casita</a>
+          <a href="productos.html" class="btn btn-outline-white btn-lg">Ver la carta</a>
+        </div>
+      </section>
+
+      <!-- BIENVENIDA (sección "Our History" de la plantilla) -->
+      <section class="bg-white" id="bienvenida">
+        <div class="container pt90 pb60">
+          <div class="row align-items-center">
+            <div class="col-lg-6 mb30">
+              <h2 class="h1 font300 mb20">Bienvenidos a La Casita de Ginger</h2>
+              <p class="subtitulo-manuscrito">¡Donde la Navidad se vive todo el año!</p>
+              <p>
+                Imagina entrar a una casita de jengibre, rodearte de detalles navideños, escuchar la
+                música de la Navidad y disfrutar de algo delicioso. Ese es el mundo de La Casita de
+                Ginger: un rincón mágico en Chillán donde la dulzura, la fantasía y la calidez se
+                encuentran durante los 365 días del año.
+              </p>
+              <p>
+                Ven a conocernos, descubre nuestras delicias y déjate envolver por una experiencia que
+                te hará sentir que la Navidad nunca termina.
+              </p>
+              <a href="productos.html" class="btn btn-dark mr-2 mb10">Ver nuestros productos</a>
+              <a href="#historia" class="btn btn-outline-primary mb10">Conoce nuestra historia</a>
+            </div>
+            <div class="col-lg-6 mb30 text-center">
+              <figure class="mb0">
+                <img src="assets/img/ginger-saludando.webp" alt="Ginger, la galletita de jengibre, saludando con la mano" class="img-fluid rounded sombra" width="400" height="267" />
+                <figcaption class="figura-texto">¡Hola! Bienvenidos a nuestro rincón mágico.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GINGER -->
+      <section class="bg-crema" id="ginger">
+        <div class="container pt90 pb60">
+          <div class="center-title">
+            <h2>Conoce a Ginger</h2>
+            <p>Nuestro personaje estrella</p>
+          </div>
+          <div class="row align-items-center">
+            <div class="col-lg-6 mb30">
+              <figure class="mb0">
+                <img src="assets/img/4-gingers.webp" alt="Cuatro imágenes de Ginger, la galletita de jengibre, corriendo y sonriendo" class="img-fluid rounded sombra" width="800" height="533" />
+                <figcaption class="figura-texto">Ginger, la galletita de jengibre que da vida a esta dulce aventura.</figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-6 mb30">
+              <p class="lead">¡Hola! Soy Ginger, la galletita de jengibre que da vida a esta dulce aventura.</p>
+              <p>
+                Mi hogar es La Casita de Ginger, un lugar donde siempre hay motivos para sonreír,
+                compartir algo rico y disfrutar de la magia de la Navidad. Aquí, las luces, los adornos,
+                la música navideña y los aromas dulces forman parte de nuestra historia durante todo el año.
+              </p>
+              <p>
+                Quiero darte la bienvenida a nuestro mundo, donde cada visita puede convertirse en un
+                recuerdo inolvidable y cada delicia es una invitación a disfrutar de los pequeños placeres de la vida.
+              </p>
+              <p><strong>¡Te esperamos en nuestra casita, donde la Navidad nunca termina!</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HISTORIA (bloque de color primario de la plantilla) -->
+      <section class="bg-primary pt90 pb90" id="historia">
+        <div class="container">
+          <div class="center-title">
+            <h2 class="text-white">Nuestra historia con sabor a hogar</h2>
+          </div>
+          <div class="row justify-content-center">
+            <div class="col-lg-9 text-center text-white">
+              <p class="lead">
+                Inspirados en la calidez de la cocina tradicional, el aroma a canela y los recuerdos
+                compartidos en familia, <strong>La Casita de Ginger</strong> nace en Chillán como un
+                rincón donde la magia y el cariño de hogar se viven todos los días.
+              </p>
+              <p>
+                Cada una de nuestras preparaciones rinde homenaje a esas recetas artesanales pasadas de
+                generación en generación, hechas 100% a mano con ingredientes seleccionados para
+                regalarte un momento dulce e inolvidable en la Región de Ñuble.
+              </p>
+              <a href="#visitanos" class="btn btn-outline-white mt20">Conoce dónde encontrarnos</a>
+              <a href="https://www.flipsnack.com/fabiolaynico/la-casita-de-ginger-vk9ykpn7t9?utm_id=97760_v0_s00_e0_tv3_a1denngp64fcod" target="_blank" rel="noopener" class="btn btn-light mt20">Lee nuestra revista</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- UN VISTAZO A LA CARTA (sección "Why choose us" de la plantilla) -->
+      <section class="bg-dark pt90 pb60" id="destacados">
+        <div class="container">
+          <div class="center-title">
+            <h2 class="text-white">Un vistazo a nuestra carta</h2>
+            <p class="text-white-gray">Recetas familiares y preparaciones artesanales para disfrutar en cada bocado</p>
+          </div>
+          <div class="row text-center">
+            <article class="col-md-4 mb30 destacado">
+              <span class="destacado-icono"><i class="fa fa-coffee"></i></span>
+              <h3 class="h4 text-white">Desayunos y onces</h3>
+              <p class="text-white-gray">Prueba nuestro famoso Desayuno "La Casita" o la Once "Ginger" con jugos naturales y pancito recién horneado.</p>
+            </article>
+            <article class="col-md-4 mb30 destacado">
+              <span class="destacado-icono"><i class="fa fa-birthday-cake"></i></span>
+              <h3 class="h4 text-white">Pastelería artesanal</h3>
+              <p class="text-white-gray">Irresistibles trozos de torta, kuchen, pies y muffins hechos 100% en casa con los mejores ingredientes.</p>
+            </article>
+            <article class="col-md-4 mb30 destacado">
+              <span class="destacado-icono"><i class="fa fa-snowflake-o"></i></span>
+              <h3 class="h4 text-white">Cafetería temática</h3>
+              <p class="text-white-gray">Desde un Espresso del Polo Norte hasta el Chocolate Caliente de la abuelita Nora con malvaviscos.</p>
+            </article>
+          </div>
+          <div class="text-center">
+            <a href="productos.html" class="btn btn-primary btn-lg">Ver la carta completa</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISÍTANOS: galería con lightbox de la plantilla + horarios -->
+      <section class="bg-white pt90 pb60" id="visitanos">
+        <div class="container">
+          <div class="center-title">
+            <h2>Una experiencia mágica en Chillán</h2>
+            <p>Nuestra ambientación temática, luces y aromas dulces te invitan a disfrutar de la Navidad en cualquier época del año</p>
+          </div>
+          <div class="row">
+            <div class="col-lg-7 mb30">
+              <div class="row gallery-row galeria-local">
+                <figure class="col-6 mb0">
+                  <a href="assets/img/casa-frontal.webp" title="Nuestro local en Chillán">
+                    <img src="assets/img/casa-frontal.webp" alt="Fachada del local de La Casita de Ginger, decorada con detalles navideños" class="img-fluid rounded" width="600" height="453" />
+                  </a>
+                  <figcaption class="figura-texto">Nuestro local en Chillán, decorado con ambiente navideño.</figcaption>
+                </figure>
+                <figure class="col-6 mb0">
+                  <a href="assets/img/stand.webp" title="Nuestro stand de madera">
+                    <img src="assets/img/stand.webp" alt="Stand de madera de La Casita de Ginger con productos y decoración navideña" class="img-fluid rounded" width="800" height="1067" />
+                  </a>
+                  <figcaption class="figura-texto">Nuestro stand de madera, llevando la magia a cada rincón.</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="col-lg-5 mb30">
+              <div class="caja-info">
+                <h3 class="h4">Visítanos</h3>
+                <p><i class="fa fa-map-marker"></i> <strong>Dirección:</strong> Yungay 95, Esquina Iquique, Chillán, Región de Ñuble, Chile.</p>
+                <p><i class="fa fa-clock-o"></i> <strong>Horarios de atención:</strong> Lunes a sábado de 9:30 a 20:30 hrs.</p>
+                <p class="nota-horario"><i class="fa fa-whatsapp"></i> Atención por WhatsApp y redes sociales toda la semana de forma flexible.</p>
+                <p class="estado-local estado-local-caja" data-estado aria-live="polite"><span class="estado-punto"></span><span class="estado-texto"></span></p>
+              </div>
+              <div class="mapa mt20">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3180.123!2d-72.1001!3d-36.6067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9668d7123456789%3A0x123456789!2sYungay%2095%2C%20Chill%C3%A1n%2C%20%C3%91uble%2C%20Chile!5e0!3m2!1ses!2scl!4v1600000000000!5m2!1ses!2scl" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de La Casita de Ginger en Google Maps"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIOS (carrusel de testimonios de la plantilla) -->
+      <section class="pt90 pb90 bg-crema" id="testimonios">
+        <div class="container">
+          <div class="center-title">
+            <h2>Experiencias dulcecitas</h2>
+            <p>Lo que opinan quienes ya han probado nuestras creaciones (comentarios en Instagram)</p>
+          </div>
+          <div class="row text-center">
+            <div class="col-md-8 mr-auto ml-auto">
+              <div class="owl-carousel owl-theme carousel-testimonials">
+                <div class="item">
+                  <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                  <p class="lead">"Tienen tortas exquisitas, en realidad que todo es muy sabroso"</p>
+                  <h5>@maritzaandrea95</h5>
+                </div>
+                <div class="item">
+                  <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                  <p class="lead">"Que linda historia 😢 ..es verdad, todo hecho con cariño y creatividad"</p>
+                  <h5>@claudita__lo</h5>
+                </div>
+                <div class="item">
+                  <p class="estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                  <p class="lead">"Hermoso lugar y muy rico lo que venden ☺️"</p>
+                  <h5>@patyflacachai</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <!-- REELS DE INSTAGRAM -->
+    <section class="pt90 pb60 bg-crema" id="instagram">
+      <div class="container">
+        <div class="center-title">
+          <h2>Síguenos en Instagram</h2>
+          <p>Descubre el día a día y nuestras últimas preparaciones en <strong>@lacasitadeginger_</strong></p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-md-6 col-lg-5 mb30">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXLBcJjiVvk/" data-instgrm-version="14"></blockquote>
+          </div>
+          <div class="col-md-6 col-lg-5 mb30">
+            <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dd6phBcRxed/" data-instgrm-version="14"></blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+    </main>
+
+    <footer class="footer pt50 pb20">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb30">
+            <a href="index.html" class="marca marca-footer mb20">
+              <img src="assets/img/logo.webp" alt="Logo de La Casita de Ginger" width="56" height="56" />
+              <span class="marca-nombre">La Casita de Ginger</span>
+            </a>
+            <p>
+              Pastelería y cafetería temática en Chillán donde la Navidad se vive
+              los 365 días del año. Preparaciones 100% hechas a mano.
+            </p>
+            <address class="mb0">
+              <i class="fa fa-map-marker"></i> Yungay 95, Esquina Iquique, Chillán, Región de Ñuble.
+            </address>
+          </div>
+          <div class="col-lg-4 mb30">
+            <h4 class="mb30">Horarios de atención</h4>
+            <!-- La clase "hoy" se agrega con JavaScript al día actual -->
+            <ul class="list-unstyled opening-time" id="listaHorarios">
+              <li class="clearfix" data-dias="1,2,3,4,5"><span class="day">Lunes a viernes</span><span class="float-right time">9:30 - 20:30</span></li>
+              <li class="clearfix" data-dias="6"><span class="day">Sábado</span><span class="float-right time">9:30 - 20:30</span></li>
+              <li class="clearfix" data-dias="0"><span class="day">Domingo</span><span class="float-right time">Pedidos por WhatsApp</span></li>
+            </ul>
+          </div>
+          <div class="col-lg-4 mb30">
+            <h4 class="mb30">Síguenos</h4>
+            <span class="clearfix">
+              <a href="https://www.instagram.com/lacasitadeginger_" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-instagram" aria-label="Instagram"><i class="fa fa-instagram"></i><i class="fa fa-instagram"></i></a>
+              <a href="https://www.facebook.com/p/La-Casita-de-Ginger-61571654724195/" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-facebook" aria-label="Facebook"><i class="fa fa-facebook"></i><i class="fa fa-facebook"></i></a>
+              <a href="https://www.tiktok.com/@lacasitadeginger" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-tiktok" aria-label="TikTok"><i class="fa fa-music"></i><i class="fa fa-music"></i></a>
+              <a href="https://wa.me/56966292613?text=Hola,%20quiero%20hacer%20un%20pedido%20en%20La%20Casita%20de%20Ginger" target="_blank" rel="noopener" class="social-icon-sm si-dark si-dark-round si-whatsapp" aria-label="WhatsApp"><i class="fa fa-whatsapp"></i><i class="fa fa-whatsapp"></i></a>
+            </span>
+            <div class="pt30">
+              <span>Correo</span>
+              <p class="lead"><a href="mailto:Fabiola.Avendano@gmail.com">Fabiola.Avendano@gmail.com</a></p>
+              <span>WhatsApp</span>
+              <p class="lead"><a href="https://wa.me/56966292613?text=Hola,%20quiero%20hacer%20un%20pedido%20en%20La%20Casita%20de%20Ginger" target="_blank" rel="noopener">+56 9 6629 2613</a></p>
+            </div>
+          </div>
+        </div>
+        <p class="footer-legal">
+          © 2026 La Casita de Ginger. Sitio desarrollado como proyecto académico de Diseño Web, IPLACEX.
+          Plantilla base: Assan 3.8 (Classic Restaurant).
+        </p>
+      </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp (presente en todas las páginas) -->
+    <a href="https://wa.me/56966292613?text=Hola,%20quiero%20hacer%20un%20pedido%20en%20La%20Casita%20de%20Ginger" class="whatsapp-flotante" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+      <i class="fa fa-whatsapp"></i>
+    </a>
+
+    <!-- Volver arriba (plantilla) -->
+    <a href="#" class="back-to-top" id="back-to-top" aria-label="Volver arriba"><i class="ti-angle-up"></i></a>
+
+    <!-- JavaScript de la plantilla: jQuery, Bootstrap, Owl Carousel, Magnific Popup, WOW -->
+    <script src="assets/plantilla/js/plugins/plugins.js"></script>
+    <script src="assets/js/plantilla.js"></script>
+    <!-- JavaScript propio de La Casita de Ginger -->
+    <script src="assets/js/casita.js"></script>
+    <script async src="https://www.instagram.com/embed.js"></script>
+  </body>
+</html>

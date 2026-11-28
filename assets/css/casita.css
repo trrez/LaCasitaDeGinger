@@ -1,0 +1,318 @@
+/*
+  casita.css — Adaptación de la plantilla Assan Restaurant a La Casita de Ginger
+  Se carga después de los estilos de la plantilla para sobrescribir colores,
+  tipografías y agregar los componentes propios del sitio (Evaluaciones N°1 y N°2).
+*/
+
+/* ===== 1. Paleta de la marca (definida en la Evaluación N°2) ===== */
+:root {
+  --crema: #fdf0e1;
+  --crema-oscuro: #f6e2c9;
+  --cafe: #482109;
+  --cafe-oscuro: #341706;
+  --canela: #a53e14;
+  --canela-oscuro: #83300f;
+  --cafe-suave: #665244;
+  --verde: #2e7d32;
+  --rojo: #c62828;
+}
+
+body {
+  color: var(--cafe-suave);
+  background-color: var(--crema);
+}
+
+h1, h2, h3, h4, h5, h6 { color: var(--cafe); }
+a { color: var(--canela); }
+a:hover, a:focus { color: var(--canela-oscuro); }
+
+.bg-crema { background-color: var(--crema); }
+.bg-dark { background-color: var(--cafe-oscuro) !important; }
+.bg-primary { background-color: var(--canela) !important; }
+.text-white-gray { color: rgba(255, 255, 255, 0.82) !important; }
+
+/* Foco visible para quienes navegan con teclado */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #f4b400;
+  outline-offset: 2px;
+}
+
+/* Botones de la plantilla con los colores de la marca */
+.btn { border-radius: 100px; }
+.btn-primary { background-color: var(--canela); border-color: var(--canela); color: #fff; }
+.btn-primary:hover, .btn-primary:focus { background-color: var(--canela-oscuro); border-color: var(--canela-oscuro); color: #fff; }
+.btn-outline-primary { color: var(--canela); border-color: var(--canela); }
+.btn-outline-primary:hover { background-color: var(--canela); color: #fff; }
+.btn-outline-white { color: #fff; border: 1px solid #fff; background: transparent; }
+.btn-outline-white:hover { background: #fff; color: var(--cafe); }
+.btn-dark { background-color: var(--cafe); border-color: var(--cafe); }
+
+/* Títulos centrados de la plantilla */
+.center-title h2 { font-size: 2.2rem; }
+.center-title:after { background-color: var(--canela); }
+.bg-primary .center-title:after, .bg-dark .center-title:after, .parallax-overlay .center-title:after { background-color: #fff; }
+.center-title p { max-width: 640px; margin-left: auto; margin-right: auto; }
+
+/* ===== 2. Encabezado: logo y nombre en lugar del logo de la plantilla ===== */
+.navbar-brand.marca img,
+.header-main.header-transparent .navbar.navbar-light.bg-faded .container .navbar-brand.marca > img {
+  position: static;
+  margin-top: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+.marca { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; }
+.marca-textos { display: flex; flex-direction: column; line-height: 1.1; }
+.marca-nombre {
+  font-family: "Mountains of Christmas", "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 1.55rem;
+  color: var(--cafe);
+}
+.marca-lema { font-size: 0.78rem; font-style: italic; color: var(--canela); }
+
+.navbar-light .navbar-nav .nav-link { color: var(--cafe); font-weight: 500; }
+.navbar .nav-item .nav-link.active { color: var(--canela) !important; }
+
+/* Barra superior con el estado del local */
+.top-bar { font-size: 0.85rem; padding: 4px 0; }
+.top-bar .top-socials { padding-top: 0; }
+.si-tiktok:hover { background-color: #000 !important; }
+.si-whatsapp:hover { background-color: #25d366 !important; }
+
+@media (min-width: 992px) {
+  .header-main.header-transparent .marca-nombre { color: #fff; }
+  .header-main.header-transparent .marca-lema { color: #f6d7b8; }
+  .header-main.header-transparent .navbar.navbar-light.bg-faded .container .navbar-nav .nav-link { color: rgba(255, 255, 255, 0.9); }
+  .header-main.header-transparent .navbar.navbar-light.bg-faded .container .navbar-nav .nav-link.active { color: #ffd9b8 !important; }
+  .header-main.header-transparent .top-bar .estado-local { color: #fff; }
+  .header-main.header-transparent.fixed-top .navbar.navbar-light.bg-faded { background-color: var(--cafe-oscuro) !important; }
+}
+
+/* ===== 3. Indicador abierto / cerrado (JavaScript) ===== */
+.estado-local { display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 500; color: var(--cafe); }
+.estado-punto { width: 10px; height: 10px; border-radius: 50%; background: #9e9e9e; flex-shrink: 0; }
+.estado-local.abierto .estado-punto { background: #43a047; box-shadow: 0 0 0 4px rgba(67, 160, 71, 0.25); }
+.estado-local.cerrado .estado-punto { background: #e53935; }
+.estado-local-caja { padding: 0.5rem 0.9rem; border-radius: 100px; background: #fff; border: 1px solid var(--crema-oscuro); }
+.estado-local-caja.abierto { color: var(--verde); }
+.estado-local-caja.cerrado { color: var(--rojo); }
+
+/* ===== 4. Portada y encabezados de página ===== */
+.bg-parallax { background-size: cover; background-position: center; background-repeat: no-repeat; }
+.parallax-overlay { position: relative; }
+.parallax-overlay:before { background-color: rgba(52, 23, 6, 0.62); }
+.parallax-overlay > .container { position: relative; z-index: 2; }
+
+.portada { min-height: 100vh; display: flex; align-items: center; padding: 170px 0 90px; }
+.portada-sobre { color: #ffd9b8; text-transform: uppercase; letter-spacing: 3px; font-size: 0.85rem; margin-bottom: 0.5rem; }
+.portada-titulo {
+  font-family: "Mountains of Christmas", "Playfair Display", serif;
+  font-weight: 700;
+  color: #fff;
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+.portada .btn { margin: 0.4rem; }
+
+.titulo-pagina { padding: 190px 0 80px; }
+.titulo-pagina h1 { font-family: "Mountains of Christmas", "Playfair Display", serif; font-weight: 700; font-size: clamp(2.4rem, 6vw, 3.8rem); }
+
+@media (max-width: 991px) {
+  .portada { min-height: 80vh; padding: 90px 0 70px; }
+  .titulo-pagina { padding: 80px 0 60px; }
+}
+
+/* ===== 5. Componentes de contenido ===== */
+.subtitulo-manuscrito { font-family: "Caveat", cursive; font-size: 1.7rem; color: var(--canela); margin-top: -0.5rem; }
+.sombra { box-shadow: 0 12px 30px rgba(72, 33, 9, 0.15); }
+.figura-texto { font-size: 0.9rem; font-style: italic; color: var(--cafe-suave); margin-top: 0.6rem; text-align: center; }
+
+.destacado-icono {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 72px; height: 72px; border-radius: 50%;
+  background: var(--canela); color: #fff; font-size: 1.8rem; margin-bottom: 1rem;
+}
+
+.caja-info { background: #fff; border-radius: 14px; padding: 1.5rem; border: 1px solid var(--crema-oscuro); }
+.caja-info .fa { color: var(--canela); width: 18px; }
+.nota-horario { font-size: 0.9rem; font-style: italic; }
+.mapa { min-height: 260px; border-radius: 14px; overflow: hidden; background: var(--crema-oscuro); }
+.mapa iframe { width: 100%; height: 100%; min-height: 260px; border: 0; display: block; }
+.galeria-local img { height: 320px; width: 100%; object-fit: cover; }
+.foto-fachada { width: 100%; height: 100%; min-height: 260px; object-fit: cover; }
+
+.estrellas { color: #f4b400; letter-spacing: 3px; margin-bottom: 0.3rem; }
+#testimonios .lead { font-style: italic; color: var(--cafe); }
+
+/* ===== 6. Página de productos ===== */
+.foto-creacion { height: 360px; width: 100%; object-fit: cover; border-radius: 12px; }
+.carousel-creaciones .owl-nav { text-align: center; margin-top: 1rem; }
+.carousel-creaciones .owl-nav button.owl-prev,
+.carousel-creaciones .owl-nav button.owl-next {
+  width: 46px; height: 46px; border-radius: 50% !important;
+  background: #fff !important; color: var(--canela) !important; margin: 0 0.4rem; font-size: 1.1rem !important;
+}
+.carousel-creaciones .owl-nav button:hover { background: var(--crema-oscuro) !important; }
+
+.tarjeta-torta {
+  background: #fff; border: 1px solid var(--crema-oscuro); border-radius: 16px; padding: 1.4rem;
+  display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(72, 33, 9, 0.06);
+}
+.tarjeta-torta h3 { border-bottom: 1px dashed rgba(131, 48, 15, 0.25); padding-bottom: 0.6rem; }
+.tarjeta-torta .nota-torta { color: var(--canela-oscuro); margin-top: auto; }
+.tarjeta-torta .btn-pedir { align-self: flex-start; }
+.insignia { background-color: var(--canela); font-weight: 500; font-size: 0.72rem; vertical-align: middle; }
+
+/* Bloque de menú oscuro de la plantilla */
+.food-menu-card { background-color: #1f0d04; }
+.food-menu-card .media h3, .food-menu-card .media strong { background-color: #1f0d04; }
+.filtros-carta { flex-wrap: wrap; gap: 0.3rem; }
+.filtros-carta .nav-link {
+  background: transparent; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 100px;
+  color: #fff; padding: 0.4rem 0.9rem; cursor: pointer; font-size: 0.9rem;
+}
+.filtros-carta .nav-link.active, .filtros-carta .nav-link:hover { background: var(--canela); border-color: var(--canela); color: #fff; }
+.filtros-carta .cuenta { opacity: 0.7; font-size: 0.75rem; margin-left: 0.2rem; }
+.buscador-carta { position: relative; max-width: 460px; margin: 0 auto; }
+.buscador-carta .fa { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--cafe-suave); }
+.buscador-carta .form-control { padding-left: 2.6rem; border-radius: 100px; height: 46px; }
+.resultado-carta { color: rgba(255, 255, 255, 0.75); text-align: center; font-size: 0.9rem; }
+.plato { margin-bottom: 1.2rem; }
+.plato-desc { color: rgba(255, 255, 255, 0.72); font-size: 0.88rem; margin-bottom: 0.3rem; }
+.plato-precio { white-space: nowrap; color: #ffd9b8 !important; }
+.plato-nombre { padding-right: 0.8rem; }
+.sin-resultados { color: #fff; text-align: center; padding: 1rem; }
+.sin-resultados a { color: #ffd9b8; text-decoration: underline; }
+
+.lista-servicios li { display: flex; gap: 0.8rem; margin-bottom: 0.9rem; }
+.lista-servicios .fa { color: var(--canela); font-size: 1.2rem; width: 22px; margin-top: 4px; }
+.galeria-especiales img { height: 210px; width: 100%; object-fit: cover; }
+
+/* ===== 7. Página de contacto: formulario ===== */
+.tarjeta-formulario { background: #fff; border-radius: 18px; padding: 2rem; box-shadow: 0 10px 30px rgba(72, 33, 9, 0.08); }
+.paso { margin-bottom: 1.5rem; }
+.paso legend { font-size: 1.15rem; font-weight: 500; color: var(--cafe); margin-bottom: 1rem; }
+.paso-numero {
+  display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;
+  border-radius: 50%; background: var(--canela); color: #fff; font-size: 0.95rem; margin-right: 0.4rem;
+}
+.obligatorio { color: var(--rojo); }
+.etiqueta-grupo { font-weight: 500; color: var(--cafe); margin-bottom: 0.5rem; }
+.form-control { border-radius: 10px; border-color: #e4d3c0; }
+.form-control:focus { border-color: var(--canela); box-shadow: 0 0 0 0.2rem rgba(165, 62, 20, 0.2); }
+
+.opciones-producto { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.7rem; margin-bottom: 1rem; }
+.opciones-entrega { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.7rem; margin-bottom: 1rem; }
+.opcion { position: relative; margin: 0; cursor: pointer; }
+.opcion input { position: absolute; opacity: 0; }
+.opcion > span {
+  display: block; height: 100%; padding: 0.9rem; border: 2px solid #ecdcc9; border-radius: 12px;
+  color: var(--cafe); font-weight: 500; transition: border-color 0.2s, background-color 0.2s;
+}
+.opcion small { display: block; font-weight: 400; color: var(--cafe-suave); margin-top: 0.2rem; }
+.opcion .fa { color: var(--canela); margin-right: 0.3rem; }
+.opcion input:checked + span { border-color: var(--canela); background: #fff5ec; }
+.opcion input:focus-visible + span { outline: 3px solid #f4b400; outline-offset: 2px; }
+
+.contador { color: var(--cafe-suave); margin-left: auto; padding-top: 0.25rem; }
+.contador.casi-lleno { color: var(--rojo); font-weight: 500; }
+.form-control.is-invalid ~ .d-flex .invalid-feedback { display: block; }
+.botones-form { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+.resumen-pedido { background: #fff5ec; border: 2px solid var(--canela); border-radius: 14px; padding: 1.5rem; }
+.resumen-pedido h3 .fa { color: var(--verde); }
+.resumen-pedido li { padding: 0.3rem 0; border-bottom: 1px dashed #e4d3c0; }
+.resumen-pedido:focus { outline: none; }
+
+/* ===== 8. Footer y botón de WhatsApp ===== */
+.footer { background-color: var(--cafe-oscuro); color: rgba(255, 255, 255, 0.75); }
+.footer h4 { color: #fff; }
+.footer a { color: #ffd9b8; }
+.footer .marca { margin-bottom: 1rem; }
+.marca-footer .marca-nombre { color: #fff; }
+.footer .opening-time li { color: rgba(255, 255, 255, 0.8); }
+.footer .opening-time li.hoy { color: #fff; font-weight: 700; }
+.footer .opening-time li.hoy .day:after { content: " (hoy)"; color: #ffd9b8; font-weight: 400; }
+.footer-legal { border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 1rem; font-size: 0.85rem; text-align: center; margin-bottom: 0; }
+
+.whatsapp-flotante {
+  position: fixed; left: 20px; bottom: 20px; z-index: 998;
+  width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 1.9rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); transition: transform 0.2s;
+}
+.whatsapp-flotante:hover, .whatsapp-flotante:focus { color: #fff; transform: scale(1.08); }
+.back-to-top { background-color: var(--canela); }
+
+/* ===== 9. Ajustes para celulares ===== */
+@media (max-width: 991px) {
+  .marca-nombre { font-size: 1.3rem; }
+  .navbar-collapse { padding-bottom: 0.8rem; }
+  .navbar .nav-item .nav-link.btn-primary { display: inline-block; margin: 0.5rem 0 0; padding: 0.5rem 1.2rem; color: #fff !important; }
+}
+@media (max-width: 575px) {
+  .marca-lema { display: none; }
+  .top-bar .top-socials { display: none; }
+  .center-title h2 { font-size: 1.7rem; }
+  .tarjeta-formulario { padding: 1.3rem; }
+  .galeria-local img { height: 200px; }
+  .foto-creacion { height: 300px; }
+  .food-menu-card { padding: 20px 12px; }
+}
+
+/* Accesibilidad: respeta a quienes desactivan las animaciones */
+@media (prefers-reduced-motion: reduce) {
+  *, *:before, *:after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ===== 10. Correcciones detectadas en las pruebas (ver informe, sección Pruebas) ===== */
+/* La plantilla usa letra de 13 px y gris claro (#999): se aumenta tamaño y contraste */
+body { font-size: 15px; line-height: 1.7; }
+p { color: inherit; }
+
+/* La clase parallax-overlay no tenía estilos en la hoja de la plantilla: se define la capa oscura */
+.parallax-overlay:before {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background-color: rgba(52, 23, 6, 0.62);
+  z-index: 1;
+}
+
+/* Los títulos de la plantilla ponían mayúscula en cada palabra ("Conoce A Ginger") */
+.center-title h2, .btn { text-transform: none; }
+.center-title h2 { letter-spacing: 0.5px; }
+
+/* Texto blanco sobre el bloque de color canela */
+.bg-primary p, .bg-primary .lead { color: #fff; }
+
+/* La galería de la plantilla fuerza enlaces al 20 % de ancho: se adapta a nuestras grillas */
+.galeria-local a, .galeria-especiales a, .carousel-creaciones a,
+#carta-tortas .gallery-row a, #ubicacion .gallery-row a { width: 100%; float: none; padding: 0; }
+
+/* Horarios del footer: la plantilla pone fondo blanco a cada texto */
+.footer .opening-time li span { background-color: var(--cafe-oscuro); }
+.footer .opening-time li:before { border-top-color: rgba(255, 255, 255, 0.15); }
+
+/* Celulares: la plantilla deja la barra de navegación fija en negro y el nombre no se leía */
+@media (max-width: 991px) {
+  .navbar.navbar-light.bg-faded,
+  .header-main.header-transparent.fixed-top .navbar.navbar-light.bg-faded { background-color: #fff !important; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12); }
+  /* La barra fija tapaba el comienzo de la portada y de los títulos de página */
+  .portada { padding-top: 130px; }
+  .titulo-pagina { padding-top: 130px; }
+}
+
+/* El botón flotante de WhatsApp tapaba los títulos a la izquierda: se mueve a la derecha */
+.whatsapp-flotante { left: auto; right: 20px; bottom: 80px; }
+@media (max-width: 575px) { .whatsapp-flotante { width: 48px; height: 48px; font-size: 1.6rem; right: 14px; bottom: 70px; } }
+
+/* Las cuatro opciones de producto caben en una fila en escritorio */
+.opciones-producto { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+
+/* La tarjeta de reserva de la plantilla medía como máximo 600 px: se ensancha para el formulario de 3 pasos */
+.reservation-card.tarjeta-formulario { max-width: none; }
+.btn.btn-link { text-transform: none; color: var(--canela); }
